@@ -95,6 +95,10 @@ Example (shortened):
 }
 ```
 
+## Documentation
+
+Full setup guide: [English](https://docs.addingwell.com/en/firestore-visitor-context) · [Français](https://docs.addingwell.com/fr/firestore-visitor-context).
+
 ## Support
 
 Open an [issue](../../issues) or contact [support@addingwell.com](mailto:support@addingwell.com).

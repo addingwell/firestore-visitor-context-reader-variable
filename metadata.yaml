@@ -1,0 +1,5 @@
+homepage: "https://www.addingwell.com"
+documentation: "https://docs.addingwell.com/en/firestore-visitor-context"
+versions:
+  - sha: 609b0c4da08c04b342a904a49af38c6d03bac884
+    changeNotes: Initial release.
