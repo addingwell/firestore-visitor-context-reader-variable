@@ -1,5 +1,7 @@
 homepage: "https://www.addingwell.com"
 documentation: "https://docs.addingwell.com/en/firestore-visitor-context"
 versions:
+  - sha: 09d08e142ef4844d81e50b861cd801fbebc5398a
+    changeNotes: Encode the GCP project ID and document ID in Firestore request URLs and rename the template to Firestore Visitor Context Reader by Addingwell.
   - sha: 609b0c4da08c04b342a904a49af38c6d03bac884
     changeNotes: Initial release.
