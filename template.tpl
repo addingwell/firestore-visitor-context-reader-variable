@@ -13,7 +13,7 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "Firestore Visitor Context Reader",
+  "displayName": "Firestore Visitor Context Reader by Addingwell",
   "description": "Gives your tags the visitor\u0027s history stored by the Firestore Visitor Context Writer: ad clicks, consent, identity and landing page. Use it once per event in an Augment event transformation.",
   "containerContexts": [
     "SERVER"
@@ -232,6 +232,7 @@ const getRequestQueryParameter = require('getRequestQueryParameter');
 const getTimestampMillis = require('getTimestampMillis');
 const sendHttpRequest = require('sendHttpRequest');
 const getGoogleAuth = require('getGoogleAuth');
+const encodeUriComponent = require('encodeUriComponent');
 
 const DATASTORE_SCOPE = 'https://www.googleapis.com/auth/datastore';
 const FIRESTORE_HOST = 'https://firestore.googleapis.com/v1/';
@@ -517,11 +518,11 @@ function decodeFields(fields) {
 // ---------- Firestore REST ----------
 
 function fsDatabasePath(project, database) {
-  return 'projects/' + project + '/databases/' + (database || '(default)');
+  return 'projects/' + encodeUriComponent(project) + '/databases/' + (database || '(default)');
 }
 
 function fsDocName(project, database, collection, id) {
-  return fsDatabasePath(project, database) + '/documents/' + collection + '/' + id;
+  return fsDatabasePath(project, database) + '/documents/' + collection + '/' + encodeUriComponent(id);
 }
 
 let googleAuth;
